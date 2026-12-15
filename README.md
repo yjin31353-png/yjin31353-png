@@ -15,6 +15,13 @@ An end-to-end portrait restoration pipeline: **NAFNet** denoising → **Real-ESR
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
+## 🧩 Other projects
+
+- **[Outline Lite](https://github.com/yjin31353-png/outline-lite)** — An Electron + Android outline note app with local-network sync.
+- **[Relational Reasoning Trainer](https://github.com/yjin31353-png/relational-reasoning-trainer)** — A local cognitive-training app with 40 controlled difficulty levels.
+- **[FxRMC-AKS Reproduction](https://github.com/yjin31353-png/mcaks-anc)** — Python reproduction of active impulsive noise control research.
+- **[夏风替我寄给你](https://github.com/yjin31353-png/anime-short)** — A 38-second procedural animated short film rendered with Canvas 2D and three-vrm.
+
 ## 📫 Contact
 
 - Email: yjin31353@gmail.com
